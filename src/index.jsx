@@ -9,6 +9,10 @@ import 'onsenui/css/onsen-css-components.css';
 import './style.css'
 
 import Editor from './editor'
+import Home from './home'
+import Login from './login'
+import Register from './register'
+import Dashboard from './dashboard'
 
 import Test from './editor/test/001/index.jsx'
 
@@ -23,8 +27,19 @@ const Layout = () => {
             <Routes>
               <Route
                 path="/"
-                element={<Editor />}
+                element={<Home />}
               />
+              
+              <Route path="/home" element={<Home />} />
+              
+              <Route path="/login" element={<Login />} />
+              
+              <Route path="/register" element={<Register />} />
+              
+              <Route path="/dashboard" element={<Dashboard />} />
+              
+              <Route path="/editor" element={<Editor />} />
+              
               <Route path="/test/*" element={<Test />} />
             </Routes>
           </BrowserRouter>
